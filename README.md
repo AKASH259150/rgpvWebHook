@@ -1,6 +1,6 @@
-# rgpv-sql-springboot-solver
-Spring Boot project to solve RGPV SQL assignment questions. Automatically generates webhook, selects SQL query based on Reg. No., saves solution.sql, and submits the final query to API.
+# rgpvWebHook
 
+Spring Boot project to solve RGPV SQL assignment questions. Automatically generates webhook, selects SQL query based on Reg. No., saves solution.sql, and submits the final query to API.
 
 # RGPV SQL Spring Boot Solver
 
@@ -53,3 +53,5 @@ CREATE TABLE PAYMENTS (
     CONSTRAINT fk_emp FOREIGN KEY (EMP_ID)
         REFERENCES EMPLOYEE(EMP_ID)
 );
+git pull origin main --allow-unrelated-histories
+git push -u origin main
